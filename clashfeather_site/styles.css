@@ -1,0 +1,50 @@
+
+:root{
+  --bg:#f7fafc; --card:#ffffff; --accent:#5b21b6;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#111827}
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;max-width:1100px;margin:0 auto}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:56px;height:56px;background:#fef3c7;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 4px 10px rgba(0,0,0,0.06)}
+.site-header h1{margin:0;font-size:18px}
+.site-header .tag{margin:0;font-size:12px;color:#6b7280}
+.main-nav a{margin-left:12px;color:#374151;text-decoration:none;padding:8px 10px;border-radius:8px}
+.main-nav .play{background:var(--accent);color:white;padding:8px 12px;border-radius:8px}
+
+.container{max-width:1100px;margin:20px auto;padding:0 24px 80px}
+.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04);margin-bottom:18px}
+.hero{display:flex;gap:18px;align-items:center}
+.hero-left{flex:1}
+.hero-right{width:220px}
+.hero h2{margin:0;font-size:26px}
+.tagline{color:#6b7280}
+.cta{margin-top:12px}
+.cta button{margin-right:8px;padding:8px 14px;border-radius:8px;border:0;background:var(--accent);color:white;cursor:pointer}
+.cta button:nth-child(2){background:transparent;color:var(--accent);border:1px solid rgba(0,0,0,0.06)}
+
+.features{display:flex;gap:8px;margin-top:12px;padding:0;list-style:none}
+.features li{background:#eef2ff;padding:8px 10px;border-radius:8px;font-size:13px;color:#374151}
+
+.chicken-card{background:linear-gradient(180deg,#fff7ed,#fff1f2);padding:12px;border-radius:12px;text-align:center}
+.chicken-emoji{font-size:48px}
+.chicken-name{font-weight:700;margin-top:8px}
+.chicken-meta{font-size:12px;color:#6b7280}
+
+.grid{display:grid;gap:12px}
+.grid.grid-cols-4{grid-template-columns:repeat(4,1fr)}
+.grid.grid-cols-3{grid-template-columns:repeat(3,1fr)}
+#chars-grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));display:grid}
+#arenas-grid{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));display:grid}
+.box{padding:12px;border-radius:10px;background:#f8fafc;border:1px solid #eef2ff}
+
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.clan-mock{background:#eef2ff;padding:10px;border-radius:8px}
+.footer{text-align:center;color:#9ca3af;padding:20px 0;margin-top:16px;font-size:13px}
+
+/* responsive */
+@media (max-width:800px){
+  .hero{flex-direction:column}
+  .two-col{grid-template-columns:1fr}
+  .main-nav{display:none}
+}

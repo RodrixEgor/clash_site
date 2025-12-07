@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>ClashFeather — Batalhas Arena</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <div class="logo">🐔</div>
+    <div>
+      <h1>ClashFeather — Batalhas Arena</h1>
+      <p class="tag">1v1 arena. Cartas, troféus, clãs e muita galinhada.</p>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <a href="#inicio">Início</a>
+    <a href="#personagens">Personagens</a>
+    <a href="#arenas">Arenas</a>
+    <a href="#clas">Clãs</a>
+    <a class="play" href="#jogar">Jogar</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section id="inicio" class="hero card">
+    <div class="hero-left">
+      <h2>Batalhas rápidas, troféus e clãs</h2>
+      <p>Partidas de 2–3 minutos, progressão por troféus e arenas. Monte seu deck, reúna o clã e suba nas ligas.</p>
+      <div class="cta">
+        <button onclick="alert('Mock: iniciar jogo')">Jogar Agora</button>
+        <button onclick="document.getElementById('personagens').scrollIntoView()">Ver Personagens</button>
+      </div>
+      <ul class="features">
+        <li>Sistema de Mana</li>
+        <li>Baús e Progressão</li>
+        <li>Modo 2v2 (Extra)</li>
+      </ul>
+    </div>
+    <div class="hero-right">
+      <div class="chicken-card">
+        <div class="chicken-emoji">🐔</div>
+        <div class="chicken-name">Galinha Gladiadora</div>
+        <div class="chicken-meta">Épica · Melee · Mana 3</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="personagens" class="card">
+    <h3>Personagens (exemplos)</h3>
+    <div class="grid" id="chars-grid">
+      <!-- characters inserted by JS -->
+    </div>
+  </section>
+
+  <section id="arenas" class="card">
+    <h3>Arenas (10)</h3>
+    <div class="grid" id="arenas-grid"></div>
+  </section>
+
+  <section id="clas" class="card">
+    <h3>Clãs</h3>
+    <div class="two-col">
+      <div>
+        <h4>Funcionalidades de Clã</h4>
+        <ul>
+          <li>Doações de cartas</li>
+          <li>Batalhas amistosas internas</li>
+          <li>Bônus semanais (ouro/xp)</li>
+          <li>Ranking de clãs</li>
+          <li>Chat interno com emojis</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Exemplo de Tela de Clã</h4>
+        <div class="clan-mock">
+          <div>Nome: GalinhaTop</div>
+          <div>Membros: 25 · Rank: #42</div>
+          <button onclick="alert('Mock: entrar no clã')">Entrar no Clã</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="baus" class="card">
+    <h3>Baús e Progressão</h3>
+    <div class="grid">
+      <div class="box">
+        <strong>Baú Comum</strong>
+        <div>Tempo: 1h</div>
+        <div>Recompensas: Ouro, Cartas Comuns</div>
+      </div>
+      <div class="box">
+        <strong>Baú Raro</strong>
+        <div>Tempo: 4h</div>
+        <div>Recompensas: Ouro, Cartas Raras</div>
+      </div>
+      <div class="box">
+        <strong>Baú Épico / Lendário</strong>
+        <div>Tempo: 12h / 24h</div>
+        <div>Recompensas: Cartas Épicas e Lendárias</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ui" class="card">
+    <h3>Interface & Menus</h3>
+    <div class="two-col">
+      <div>
+        <h4>Tela Inicial</h4>
+        <p>Mostra seu troféu, liga atual, botões para Jogar / Loja / Clã / Passe.</p>
+      </div>
+      <div>
+        <h4>Tela de Batalha</h4>
+        <p>Arena 3D vista do topo, barra de mana, mão de cartas na parte inferior, timer no topo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="extras" class="card">
+    <h3>Extras</h3>
+    <div class="grid">
+      <div class="box"><strong>Missões Diárias</strong><div>Pequenas tarefas que premiam ouro e baús.</div></div>
+      <div class="box"><strong>Passe de Batalha</strong><div>Níveis gratuitos e pagos com recompensas visuais e cartas exclusivas.</div></div>
+      <div class="box"><strong>Eventos</strong><div>Modos rotativos: 2v2, torneios, desafios de draft.</div></div>
+      <div class="box"><strong>Modo 2v2</strong><div>Junte-se a um amigo e lute em dupla — casual ou ranqueado.</div></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    Protótipo de site — design de jogo criado para inspiração. Feito por ChatGPT.
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
